@@ -1,0 +1,22 @@
+{
+    "flutter": {
+        "platforms": {
+            "android": {
+                "default": {
+                    "projectId": "hide-and-squeak-e21ee",
+                    "appId": "1:652299001851:android:f23b079c8e7151254fb55e",
+                    "fileOutput": "android/app/google-services.json"
+                }
+            },
+            "dart": {
+                "lib/firebase_options.dart": {
+                    "projectId": "hide-and-squeak-e21ee",
+                    "configurations": {
+                        "android": "1:652299001851:android:f23b079c8e7151254fb55e",
+                        "ios": "1:652299001851:ios:09034c8f455ac03c4fb55e"
+                    }
+                }
+            }
+        }
+    }
+}

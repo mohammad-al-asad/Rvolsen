@@ -1,0 +1,83 @@
+//await mongoose.connect('mongodb://127.0.0.1:27017/test');
+import { Server } from 'http';
+import mongoose from 'mongoose';
+import app from './app';
+
+
+import httpStatus from 'http-status';
+import config from './app/config';
+import AppError from './app/errors/AppError';
+
+
+let server: Server;
+
+async function main() {
+  try {
+    await mongoose.connect(config.database_url as string);
+    console.log('database connected succesfully');
+
+    server = app.listen(config.port, () => {
+      // console.log(`navuboy app listening on port ${config.port}`);
+      console.log(`hide and squeaks listening http://${`localhost`}:${config.port}`)
+    });
+
+    process.on('unhandledRejection', () => {
+      if (server) {
+        server.close(() => {
+          process.exit(1);
+        });
+      } else {
+        process.exit(1);
+      }
+    });
+
+    process.on('uncaughtException', () => {
+      if (server) {
+        server.close(() => {
+          process.exit(1);
+        });
+      } else {
+        process.exit(1);
+      }
+    });
+   
+    process.on('SIGTERM', () => {
+      console.log('SIGTERM received');
+      if (server) {
+        server.close(() => {
+          console.log('Server closed due to SIGTERM');
+          process.exit(0);
+        });
+      } else {
+        process.exit(0);
+      }
+    });
+
+    process.on('SIGINT', () => {
+      console.log('SIGINT received');
+      if (server) {
+        server.close(() => {
+          console.log('Server closed due to SIGINT');
+          process.exit(0);
+        });
+      } else {
+        process.exit(0);
+      }
+    });
+
+    //  connectSocket(server)
+    
+  } catch (err: any) {
+    throw new AppError(
+      httpStatus.SERVICE_UNAVAILABLE,
+      'server unavailable',
+      err,
+    );
+  }
+}
+
+
+main().then(() => {
+  console.log('-- hide and squeaks `server is running---');
+});
+

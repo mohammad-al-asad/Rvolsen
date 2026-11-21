@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>652299001851-213f5kkc23hibcbbchoa12uj4vvs5tgt.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.652299001851-213f5kkc23hibcbbchoa12uj4vvs5tgt</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>652299001851-2gsghjohv88a4kjuohggat2t7dl0lv0k.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyBHYvQbGCB_k0d92YdwqwnvA5w8kTwsXXk</string>
+	<key>GCM_SENDER_ID</key>
+	<string>652299001851</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.example.hideAndSqueaks</string>
+	<key>PROJECT_ID</key>
+	<string>hide-and-squeak-e21ee</string>
+	<key>STORAGE_BUCKET</key>
+	<string>hide-and-squeak-e21ee.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:652299001851:ios:09034c8f455ac03c4fb55e</string>
+</dict>
+</plist>

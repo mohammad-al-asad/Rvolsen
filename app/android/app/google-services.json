@@ -1,0 +1,62 @@
+{
+  "project_info": {
+    "project_number": "652299001851",
+    "project_id": "hide-and-squeak-e21ee",
+    "storage_bucket": "hide-and-squeak-e21ee.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:652299001851:android:f23b079c8e7151254fb55e",
+        "android_client_info": {
+          "package_name": "com.rita.hide_and_squeaks"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "652299001851-2gsghjohv88a4kjuohggat2t7dl0lv0k.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.rita.hide_and_squeaks",
+            "certificate_hash": "8193c423e310c7f061715c91bd03483fafbe0895"
+          }
+        },
+        {
+          "client_id": "652299001851-akrl6q588f4kr9rl698rg189n5bf2pqq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.rita.hide_and_squeaks",
+            "certificate_hash": "97e6f02ee1f71e969e5442cc46e39fed8df0c1f4"
+          }
+        },
+        {
+          "client_id": "652299001851-jubug2i0fkgqqtl872lg8ao73dfib39d.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCphgeydmbd4rJNVTb0ilLTzUImIuASxp8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "652299001851-jubug2i0fkgqqtl872lg8ao73dfib39d.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "652299001851-213f5kkc23hibcbbchoa12uj4vvs5tgt.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.hideAndSqueaks"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
