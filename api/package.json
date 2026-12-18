@@ -7,13 +7,13 @@
     "ts-express-kit": "./dist/bin/cli.js"
   },
   "scripts": {
-    "build": "node initiate && node initiate && node initiate && node initiate && node initiate && node initiate && tsc",
+    "build": "node initiate && node initiate && node initiate && node initiate && node initiate && node initiate && node initiate && tsc",
     "lint": "eslint src --ignore-path .eslintignore --ext .ts",
     "lint:fix": "npx eslint src --fix",
     "prettier": "prettier --ignore-path .gitignore --write \"./src/**/*.+(js|ts|json)\"",
     "prettier:fix": "npx prettier --write src",
-    "dev": "node initiate && node initiate && node initiate && node initiate && node initiate && node initiate && ts-node-dev --respawn --transpile-only ./src/server.ts",
-    "start": "node initiate && node initiate && node initiate && node initiate && node initiate && node initiate && node ./dist/src/server.js",
+    "dev": "node initiate && node initiate && node initiate && node initiate && node initiate && node initiate && node initiate && ts-node-dev --respawn --transpile-only ./src/server.ts",
+    "start": "node initiate && node initiate && node initiate && node initiate && node initiate && node initiate && node initiate && node ./dist/src/server.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [
